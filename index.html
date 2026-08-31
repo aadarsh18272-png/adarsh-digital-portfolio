@@ -1,0 +1,249 @@
+<!doctype html>
+<html lang="en">
+<head>
+  <meta charset="UTF-8" />
+  <meta name="viewport" content="width=device-width, initial-scale=1.0" />
+  <meta name="theme-color" content="#101010" />
+
+  <title>Adarsh — Digital World</title>
+
+  <link rel="preconnect" href="https://fonts.googleapis.com">
+  <link rel="preconnect" href="https://fonts.gstatic.com" crossorigin>
+
+  <link
+    href="https://fonts.googleapis.com/css2?family=DM+Mono:wght@400;500&family=Space+Grotesk:wght@400;500;600;700&display=swap"
+    rel="stylesheet"
+  >
+
+  <link rel="stylesheet" href="./style.css" />
+</head>
+
+<body>
+
+  <div id="app">
+
+    <!-- LOADING SCREEN -->
+    <div id="loading-screen" class="screen">
+
+      <div class="loading-mark">
+        AD
+      </div>
+
+      <div class="loading-copy">
+        INITIALIZING DIGITAL WORLD
+        <span class="loading-dots"></span>
+      </div>
+
+      <div class="loading-bar">
+        <span id="loading-progress"></span>
+      </div>
+
+    </div>
+
+
+    <!-- THREE.JS CANVAS -->
+    <main
+      id="scene-wrap"
+      aria-label="Interactive 3D portfolio"
+    >
+      <canvas id="scene"></canvas>
+    </main>
+
+
+    <!-- INTRO -->
+    <section
+      id="intro-ui"
+      class="intro-ui"
+      aria-label="Portfolio introduction"
+    >
+
+      <div class="intro-top">
+
+        <span class="eyebrow">
+          ADARSH.
+        </span>
+
+        <span class="availability">
+          <i></i>
+          AVAILABLE FOR CREATIVE WORK
+        </span>
+
+      </div>
+
+
+      <div class="intro-center">
+
+        <p class="kicker">
+          ✦ DIGITAL CREATOR
+        </p>
+
+        <h1>
+          Hey,<br>
+          <span>I'm Adarsh.</span>
+        </h1>
+
+        <p class="intro-copy">
+          I build AI experiments, web applications
+          <br class="desktop-break">
+          and digital experiences with a little
+          <br class="desktop-break">
+          bit of chaos.
+        </p>
+
+        <button
+          id="enter-world"
+          class="primary-btn"
+          type="button"
+        >
+          <span>ENTER MY WORLD</span>
+          <b>→</b>
+        </button>
+
+      </div>
+
+
+      <div class="intro-bottom">
+
+        <span>
+          DRAG TO LOOK AROUND
+        </span>
+
+        <span class="room-index">
+          01&nbsp;&nbsp; MY DIGITAL ROOM
+        </span>
+
+      </div>
+
+    </section>
+
+
+    <!-- WORLD HUD -->
+    <div
+      id="world-hud"
+      class="world-hud"
+      aria-hidden="true"
+    >
+
+      <div class="hud-brand">
+        ADARSH<span>/WORLD</span>
+      </div>
+
+      <div class="hud-help">
+        DRAG / MOVE&nbsp;&nbsp; • &nbsp;&nbsp;CLICK OBJECTS
+      </div>
+
+      <button
+        id="hud-reset"
+        class="hud-reset"
+        type="button"
+      >
+        ROOM <span>↵</span>
+      </button>
+
+    </div>
+
+
+    <!-- TOOLTIP -->
+    <div
+      id="tooltip"
+      class="tooltip"
+      role="status"
+      aria-live="polite"
+    >
+
+      <div class="tooltip-kicker">
+        INTERACT
+      </div>
+
+      <strong id="tooltip-title">
+        PROJECTS
+      </strong>
+
+      <p id="tooltip-description">
+        Explore my work.
+      </p>
+
+      <span>
+        CLICK TO ENTER →
+      </span>
+
+    </div>
+
+
+    <!-- INFORMATION PANEL -->
+    <aside
+      id="info-panel"
+      class="info-panel"
+      aria-hidden="true"
+      aria-labelledby="panel-title"
+    >
+
+      <button
+        id="close-panel"
+        class="close-btn"
+        type="button"
+        aria-label="Close panel"
+      >
+        ×
+      </button>
+
+      <div
+        class="panel-number"
+        id="panel-number"
+      >
+        01
+      </div>
+
+      <div class="panel-content">
+
+        <p
+          class="panel-kicker"
+          id="panel-kicker"
+        >
+          PORTFOLIO
+        </p>
+
+        <h2 id="panel-title">
+          PROJECTS
+        </h2>
+
+        <p id="panel-description"></p>
+
+        <div id="panel-body"></div>
+
+        <div class="panel-actions">
+
+          <button
+            id="back-room"
+            class="primary-btn small"
+            type="button"
+          >
+            <span>BACK TO ROOM</span>
+            <b>↩</b>
+          </button>
+
+        </div>
+
+      </div>
+
+    </aside>
+
+
+    <!-- MOBILE -->
+    <div
+      id="mobile-hint"
+      class="mobile-hint"
+    >
+      SWIPE TO EXPLORE
+    </div>
+
+  </div>
+
+
+  <script
+    type="module"
+    src="./script.js"
+  ></script>
+
+</body>
+</html>
